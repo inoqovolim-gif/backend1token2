@@ -1,0 +1,11 @@
+<?php
+
+// Composer autoload
+require __DIR__ . '/../vendor/autoload.php';
+require __DIR__ . '/../vendor/yiisoft/yii2/Yii.php';
+
+// Konfiguratsiyani yuklash
+$config = require __DIR__ . '/../config/web.php';
+
+// Applicationni yaratish va ishga tushirish
+(new yii\web\Application($config))->run();
